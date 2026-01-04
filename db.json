@@ -1,0 +1,34 @@
+{
+  "expenses": [
+    {
+      "id": "e1",
+      "title": "Car Insurance",
+      "date": "2025-4-11",
+      "amount": 1200
+    },
+    {
+      "id": "e2",
+      "title": "House Rent",
+      "date": "2025-5-12",
+      "amount": 100
+    },
+    {
+      "id": "e3",
+      "title": "Tution Fees",
+      "date": "2025-6-15",
+      "amount": 500
+    },
+    {
+      "id": "e4",
+      "title": "College Fees",
+      "date": "2025-7-15",
+      "amount": 4500
+    },
+    {
+      "id": "0.6206187933372538",
+      "title": "fees",
+      "amount": "120",
+      "date": "2025-12-04T00:00:00.000Z"
+    }
+  ]
+}
